@@ -1,0 +1,19 @@
+{
+  "name": "nti-lab3-rest-api",
+  "version": "1.0.0",
+  "description": "Lab 3 - Express + MongoDB REST API with users and todos linked by userId",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.20.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
